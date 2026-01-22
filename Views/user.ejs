@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Info</title>
+</head>
+
+<body>
+    <h1>User Info</h1>
+    <ul>
+        <%for(let i=0; i<users.length; i++){ %>
+            <li>
+                <%=users[i]%>
+            </li>
+            <%}%>
+    </ul>
+
+    <ul>
+        <%users.forEach(data=>{ %>
+            <li>
+                <%= user.name %> - <%= user.email %> - <%= user.age %>
+            </li>
+            <%})%>
+    </ul>
+</body>
+
+</html>

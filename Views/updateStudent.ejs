@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Update Record</title>
+  </head>
+  <body>
+    <h1>Update student record in MongoDB</h1>
+    <form method="post" action="/userInfo/update/<%= result._id%>">
+      <input type="text" name="name" value="<%=result.name%>" placeholder="Enter Name" /><br />
+      <input type="email" name="email" value="<%=result.email%>" placeholder="Enter email" /><br />
+      <input type="text" name="age" value="<%=result.age%>" placeholder="Enter age" /><br />
+      <button>Update</button>
+    </form>
+  </body>
+</html>
